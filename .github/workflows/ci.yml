@@ -24,7 +24,6 @@ jobs:
       - name: Setup 3rd party
         run: |
           cargo install cargo-deny --locked
-          cargo install cargo-llvm-cov --locked
 
       - uses: Swatinem/rust-cache@v2
         with:
@@ -49,15 +48,3 @@ jobs:
         run: |
           cargo build --all-targets --verbose
           cargo test --all --verbose
-
-      - name: Generate coverage (LCOV)
-        run: |
-          mkdir -p coverage
-          cargo llvm-cov --workspace --all-features --lcov --output-path coverage/lcov.info
-
-      - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v5
-        with:
-          token: ${{ secrets.CODECOV_TOKEN }}
-          slug: marconae/tinypw
-          files: coverage/lcov.info

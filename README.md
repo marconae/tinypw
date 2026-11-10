@@ -4,7 +4,7 @@
 
 # tinypw
 
-![CI](https://github.com/marconae/tinypw/actions/workflows/ci.yml/badge.svg) [![codecov](https://codecov.io/gh/marconae/tinypw/graph/badge.svg)](https://codecov.io/gh/marconae/tinypw)
+![CI](https://github.com/marconae/tinypw/actions/workflows/ci.yml/badge.svg)
 
 A tiny, fast CLI tool to generate random passwords.
 
